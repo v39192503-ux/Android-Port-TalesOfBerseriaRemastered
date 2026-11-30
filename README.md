@@ -26,3 +26,4 @@ Os APKs e os dados do jogo são disponibilizados na seção [Releases](../../rel
 ## Status
 
 Experimental. Compatibilidade, desempenho, estabilidade e funcionamento em diferentes aparelhos ainda precisam de testes. Projeto comunitário, não oficial e não afiliado aos detentores dos direitos de Tales of Berseria.
+\n\n## APK das skins (experimental)\n\nO APK com as skins de controles foi disponibilizado como **unsigned** porque a chave original e sua senha não estão disponíveis. Este arquivo ainda não está assinado e o Android não instalará APKs unsigned; não tente substituir a instalação atual. Para distribuir uma versão instalável será necessária uma nova chave de assinatura, o que impedirá atualização direta sobre instalações assinadas pela chave original (exigirá desinstalação, podendo apagar dados).\n\nArquivo: [TalesOfBerseriaRemastered-skins-UNSIGNED.apk](./TalesOfBerseriaRemastered-skins-UNSIGNED.apk)\n
