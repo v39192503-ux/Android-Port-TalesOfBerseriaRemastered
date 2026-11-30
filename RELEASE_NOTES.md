@@ -1,43 +1,29 @@
-﻿# TalesOfBerseriaRemastered Android Port â€” Experimental
-
-**Experimental build / Projeto experimental**
+﻿# Tales of Berseria Remastered Android Port — Experimental
 
 ## Downloads
-- APK: TalesOfBerseriaRemastered.apk
-- Dados (~90 MB): Tales Of berseria DADOS.7z
+- APK base: TalesOfBerseriaRemastered.apk
+- Dados (~90 MB): pacote de dados separado, conforme instruções do port.
 
 ## Base / Credits
-Port criado com auxÃ­lio de IA e baseado em grande parte no projeto de recompilaÃ§Ã£o N-Plus-Recomp:
+Projeto baseado em grande parte no N-Plus-Recomp:
 https://github.com/sinxzinho97/N-Plus-Recomp
 
-CrÃ©ditos e agradecimentos a sinxzinho97 e colaboradores pelo projeto base de recompilaÃ§Ã£o.
+Créditos a sinxzinho97 e colaboradores.
 
-## Experimental status
-Ainda experimental, sem testes de compatibilidade abrangentes. Desempenho, estabilidade e suporte a aparelhos podem variar.
+## Skin controls update (branch atualizacao-skins)
+- Sprites touch atualizados para phone e tablet.
+- Somente assets/overlay/phone.png e assets/overlay/tablet.png foram substituídos; theme.tsv preservado.
+- APK assinado com nova chave RSA 3072 bits e validado (apksigner verify e zipalign -c).
+- Certificado SHA-256: 95f62856ae235d572dc9b39ecba58293dacfbf4b153a573b6d75b2e5b7d28c1c
+- Keystore e senha de assinatura não incluídas.
 
-## InstalaÃ§Ã£o
-Extraia o arquivo de dados conforme as instruÃ§Ãµes do port/dispositivo e instale o APK. O projeto ainda estÃ¡ em fase experimental.
+**Compatibilidade de instalação:** assinatura nova não permite atualização direta sobre a versão assinada com a chave original. Instalação limpa pode ser necessária e desinstalar o app pode apagar saves/dados. Faça backup antes.
 
-NÃ£o Ã© um port oficial e nÃ£o possui afiliaÃ§Ã£o com os detentores de direitos. 
-## AtualizaÃ§Ã£o de skins (branch atualizacao-skins)
+**Não testado no dispositivo.**
 
-- Novos sprites de controles touch para phone/tablet e imagem de prÃ©via adicionados.
-- No APK, somente assets/overlay/phone.png e assets/overlay/tablet.png foram substituÃ­dos; theme.tsv permaneceu idÃªntico ao original.
-- APK de preparaÃ§Ã£o alinhado, sem assinatura final. A assinatura/publicaÃ§Ã£o aguardam confirmaÃ§Ã£o da chave original.
-- **NÃ£o testado em aparelho.**
+## Camera patch audit (experimental)
+- Patches passaram git apply --check e foram aplicados em cópia isolada de auditoria.
+- Perfil USA 0100E0D01F224000 não estava disponível na base; somente perfil asiático encontrado.
+- Patch de câmera não foi compilado nem integrado; não usar biblioteca asiática no perfil USA.
 
- 
-## Auditoria experimental de câmera (patches da pasta)
-
-- Patches 0001-camera-por-arrasto e 0002-tema-berseria passaram no git apply --check e foram aplicados **somente em cópia isolada de auditoria** do nx2android, no commit base informado.
-- A cópia de auditoria confirmou que o perfil USA 0100E0D01F224000 não existe nessa base; somente o perfil asiático 01003FD01F22E000 está presente.
-- Portanto, a câmera por arrasto **não foi compilada** e não foi integrada ao APK. Não usar a biblioteca asiática na versão USA.
-- APK de skins segue alinhado, mas sem assinatura final. Não testado no aparelho.
-
-
-### APK skins disponibilizado (unsigned)
-- APK alinhado com skins, publicado no branch como arquivo unsigned.
-- Assinatura original indisponível: sem senha da keystore.
-- Não instalável até receber assinatura válida. Não substituir a instalação existente.
-- Para assinatura nova, instalação limpa será necessária e poderá apagar dados.
-
+Projeto experimental, não oficial e sem afiliação com os detentores dos direitos.

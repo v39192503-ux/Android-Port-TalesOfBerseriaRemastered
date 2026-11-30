@@ -2,35 +2,31 @@
 
 > **Experimental / Projeto experimental**
 
-Port Android de Tales of Berseria Remastered, desenvolvido com auxílio de IA e baseado em grande parte no projeto de recompilação N-Plus-Recomp.
+Port Android experimental de Tales of Berseria Remastered, desenvolvido com auxílio de IA e baseado em grande parte no projeto N-Plus-Recomp.
 
-## Skins personalizadas dos controles (em preparação)
+## Skins personalizadas dos controles
 
-Esta branch **atualizacao-skins** adiciona novas skins para controles touch:
-- Layout phone e tablet atualizados (somente imagens phone.png e tablet.png).
-- theme.tsv mantido idêntico ao APK original.
+Esta branch **atualizacao-skins** contém novas skins para controles touch:
+- Layout phone e tablet atualizado (imagens phone.png e tablet.png).
+- theme.tsv mantido idêntico ao APK-base.
 - Prévia visual em assets/skins/previa_skins.png.
-- APK preparado e alinhado, mas **ainda sem assinatura final**. A atualização assinada depende da confirmação da chave de assinatura original para preservar a possibilidade de atualização sobre a instalação existente.
+- APK alinhado, assinado com nova chave RSA de 3072 bits e verificado com apksigner.
 
-A versão final não será publicada antes da assinatura e da validação.
+**Atenção à assinatura:** esta build utiliza uma nova chave. Não é compatível como atualização direta com instalações assinadas pela chave original. A troca pode exigir desinstalar a versão existente, o que pode apagar dados/saves. Faça backup antes. Não desinstale automaticamente.
+
+Certificado desta build (SHA-256):
+95f62856ae235d572dc9b39ecba58293dacfbf4b153a573b6d75b2e5b7d28c1c
+
+Keystore e senha **não são distribuídos**.
 
 ## Base e créditos
-
-- Projeto-base de recompilação: https://github.com/sinxzinho97/N-Plus-Recomp
-- Créditos e agradecimentos a sinxzinho97 e colaboradores pelo projeto-base e trabalho de recompilação.
+- Projeto-base: https://github.com/sinxzinho97/N-Plus-Recomp
+- Créditos e agradecimentos a sinxzinho97 e colaboradores pelo projeto-base e recompilação.
 
 ## Downloads
-
-Os APKs e os dados do jogo são disponibilizados na seção [Releases](../../releases). O pacote de dados (~90 MB) é separado do APK.
+- APK skins assinado: TalesOfBerseriaRemastered-skins-SIGNED.apk
+- APK unsigned de preparação: TalesOfBerseriaRemastered-skins-UNSIGNED.apk
+- APKs e dados base: consulte Releases. Os dados do jogo são separados do APK.
 
 ## Status
-
-Experimental. Compatibilidade, desempenho, estabilidade e funcionamento em diferentes aparelhos ainda precisam de testes. Projeto comunitário, não oficial e não afiliado aos detentores dos direitos de Tales of Berseria.
-
-
-## APK das skins (experimental)
-
-O APK com as skins de controles foi disponibilizado como **unsigned** porque a chave original e sua senha não estão disponíveis. Este arquivo ainda não está assinado e o Android não instalará APKs unsigned; não tente substituir a instalação atual. Para distribuir uma versão instalável será necessária uma nova chave de assinatura, o que impedirá atualização direta sobre instalações assinadas pela chave original (exigirá desinstalação, podendo apagar dados).
-
-Arquivo: [TalesOfBerseriaRemastered-skins-UNSIGNED.apk](./TalesOfBerseriaRemastered-skins-UNSIGNED.apk)
-
+**Experimental e não testado no aparelho nesta etapa.** Compatibilidade, desempenho e estabilidade variam. Projeto comunitário, não oficial e não afiliado aos detentores dos direitos de Tales of Berseria.
