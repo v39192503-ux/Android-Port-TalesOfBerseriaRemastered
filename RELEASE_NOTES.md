@@ -26,3 +26,10 @@ NÃ£o Ã© um port oficial e nÃ£o possui afiliaÃ§Ã£o com os detentores de
 - APK de preparaÃ§Ã£o alinhado, sem assinatura final. A assinatura/publicaÃ§Ã£o aguardam confirmaÃ§Ã£o da chave original.
 - **NÃ£o testado em aparelho.**
 
+ 
+## Auditoria experimental de câmera (patches da pasta)
+
+- Patches 0001-camera-por-arrasto e 0002-tema-berseria passaram no git apply --check e foram aplicados **somente em cópia isolada de auditoria** do nx2android, no commit base informado.
+- A cópia de auditoria confirmou que o perfil USA 0100E0D01F224000 não existe nessa base; somente o perfil asiático 01003FD01F22E000 está presente.
+- Portanto, a câmera por arrasto **não foi compilada** e não foi integrada ao APK. Não usar a biblioteca asiática na versão USA.
+- APK de skins segue alinhado, mas sem assinatura final. Não testado no aparelho.
