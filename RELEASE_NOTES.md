@@ -33,4 +33,11 @@ NÃ£o Ã© um port oficial e nÃ£o possui afiliaÃ§Ã£o com os detentores de
 - A cópia de auditoria confirmou que o perfil USA 0100E0D01F224000 não existe nessa base; somente o perfil asiático 01003FD01F22E000 está presente.
 - Portanto, a câmera por arrasto **não foi compilada** e não foi integrada ao APK. Não usar a biblioteca asiática na versão USA.
 - APK de skins segue alinhado, mas sem assinatura final. Não testado no aparelho.
-\n\n### APK skins disponibilizado (unsigned)\n- APK alinhado com skins, publicado no branch como arquivo unsigned.\n- Assinatura original indisponível: sem senha da keystore.\n- Não instalável até receber assinatura válida. Não substituir a instalação existente.\n- Para assinatura nova, instalação limpa será necessária e poderá apagar dados.\n
+
+
+### APK skins disponibilizado (unsigned)
+- APK alinhado com skins, publicado no branch como arquivo unsigned.
+- Assinatura original indisponível: sem senha da keystore.
+- Não instalável até receber assinatura válida. Não substituir a instalação existente.
+- Para assinatura nova, instalação limpa será necessária e poderá apagar dados.
+
